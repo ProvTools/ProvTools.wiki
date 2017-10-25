@@ -1,4 +1,4 @@
-Welcome to the ProvTools Contribution wiki!
+Thanks for contributing! 
 
 - Submit as an enhancement (label) to the provtools issue system for feedback
 - We'll initiate a project and track development
